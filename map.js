@@ -6,8 +6,8 @@
   const publicName = sign => ({JP1:'Junction Point 1',JP2:'Junction Point 2',NR1:'Northridge 1',NR4:'Northridge 4',C101:'Grande Central 101',C103:'Grande Central 103'}[sign.id]);
   function mail(sign, panel) {
     const subject = `Sign space inquiry — ${publicName(sign)}${panel ? ' — panel '+panel.position : ''} — ${sign.address}`;
-    const body = `Hello Plyon Sign Company,\n\nI’m interested in ${panel ? 'panel '+panel.position : 'sign space'} at ${publicName(sign)} (${sign.name}), ${sign.address}, Grande Prairie.\n\nBusiness name: \nPreferred start date: \nPhone number: \n\nPlease confirm availability and pricing.\n`;
-    return `mailto:info@plyonsigncompany.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    const body = `Hello Pylon Sign Company,\n\nI’m interested in ${panel ? 'panel '+panel.position : 'sign space'} at ${publicName(sign)} (${sign.name}), ${sign.address}, Grande Prairie.\n\nBusiness name: \nPreferred start date: \nPhone number: \n\nPlease confirm availability and pricing.\n`;
+    return `mailto:info@pylonsigncompany.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
   }
   function selectSign(sign, fromMap = false) {
     selected = sign.id;
